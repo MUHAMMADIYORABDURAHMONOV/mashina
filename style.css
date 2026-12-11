@@ -1,0 +1,19 @@
+*{box-sizing:border-box;margin:0;user-select:none;-webkit-user-select:none}
+body{overflow:hidden;background:#0b1020;color:#fff;font:16px system-ui,sans-serif}canvas{display:block}
+button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 18px;background:#2563eb;color:#fff;cursor:pointer;touch-action:none}
+#screen{position:fixed;inset:0;overflow:auto;background:#0b1020ee;padding:24px;text-align:center;z-index:3}#screen:empty{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;max-width:1100px;margin:20px auto}
+.mode{padding:10px;background:#1b2440}.mode img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px}
+.box{background:#1b2440;border-radius:14px;padding:12px;display:grid;gap:8px}
+#hud{position:fixed;top:10px;left:12px;white-space:pre-line;font-weight:700;text-shadow:0 1px 4px #000}
+#msg{position:fixed;top:22%;width:100%;text-align:center;font-size:28px;font-weight:800;text-shadow:0 2px 6px #000;pointer-events:none}
+#top{position:fixed;top:10px;right:10px;display:flex;gap:6px}#top button{padding:10px 12px}canvas{touch-action:none}
+#pad{display:none;position:fixed;bottom:12px;left:10px;right:10px;justify-content:space-between;align-items:flex-end;touch-action:none}
+#pad button{min-width:64px;min-height:56px;background:#0008}.right{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;max-width:240px;margin-left:auto}
+#pad>.car{display:flex;gap:10px}
+#joy{display:none;width:120px;height:120px;border-radius:50%;background:#0006;position:relative}#joy i{position:absolute;left:35px;top:35px;width:50px;height:50px;border-radius:50%;background:#fff9}
+.foot #pad .car{display:none}.foot #joy{display:block}
+@media(pointer:coarse),(max-width:800px){#pad{display:flex}}
+#screen.garage{top:44%;background:#0b1020dd;padding:12px}
+.list{display:flex;gap:6px;overflow-x:auto;padding:10px 0}.list button{white-space:nowrap}
+.garage p{margin:8px 0}.garage button{padding:8px 12px;margin:2px}.garage .on{outline:3px solid #fff}.garage .sw{width:34px;height:34px;border:2px solid #fff8}
